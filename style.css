@@ -1,0 +1,198 @@
+body {
+  display: flex;
+  align-items: center;
+  background-color: rgb(72, 72, 73);
+  justify-content: center;
+  flex-direction: column;
+}
+#container {
+  width: 1400px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+header {
+  width: 100%;
+  height: 400px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  border-left: 5px solid black;
+  border-right: 5px solid black;
+}
+.menu {
+  cursor: pointer;
+  transition: ease;
+}
+.menu:hover {
+  width: 90px;
+  content: url(/assets/menuHover.png);
+  transition-delay: 50s;
+  transform: rotate(180deg);
+  transition: transform 0.8s ease-in-out;
+}
+h1 {
+  background: linear-gradient(
+    to right,
+    rgb(125, 199, 248) 50%,
+    rgb(42, 200, 248) 0
+  );
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+  font-family: Arial;
+  font-size: 5vh;
+  text-align: center;
+  display: flex;
+}
+a {
+  background: linear-gradient(
+    to right,
+    rgb(125, 199, 248) 50%,
+    rgb(42, 200, 248) 0
+  );
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+  font-family: Arial;
+  font-size: 5vh;
+}
+#nav {
+  width: 605px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  border-left: 5px solid black;
+  border-right: 5px solid black;
+}
+footer {
+  width: 100%;
+  height: 400px;
+  background-color: black;
+  border-left: 10px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+table {
+  width: 80%;
+  border-collapse: collapse without;
+  font-size: 3vh;
+  color: rgb(27, 185, 248);
+}
+.hidden {
+  border: none;
+}
+th,
+td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+.short {
+  width: auto;
+  text-align: center;
+}
+.center {
+  text-align: center;
+}
+nav {
+  display: flex;
+  gap: 20px;
+  display: none;
+}
+#top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  width: 100%;
+}
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.letra {
+  width: 45px;
+  height: 45px;
+  background-color: antiquewhite;
+}
+.link {
+  margin-right: 10px;
+}
+.copy {
+  color: antiquewhite;
+  font-size: 2vh;
+  margin: 0;
+}
+.aboutP {
+  color: antiquewhite;
+  font-size: 3vh;
+  margin: 0;
+  font-family: "Ga Maamli", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.about {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: auto;
+  margin-bottom: 40px;
+}
+.about-paragraph {
+  background: linear-gradient(
+    to right,
+    rgb(125, 199, 248) 50%,
+    rgb(42, 200, 248) 0
+  );
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: "Bodoni Moda SC", serif;
+  font-optical-sizing: auto;
+  font-size: 3vh;
+}
+@media screen and (max-width: 1339px) {
+  #container {
+    width: 100%;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 2vh;
+  }
+  header {
+    flex-direction: column;
+  }
+  nav {
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+  }
+  #nav {
+    width: 340px;
+  }
+  a {
+    font-size: 3vh;
+  }
+  .menu {
+    width: 8vh;
+  }
+}
